@@ -1,0 +1,331 @@
+# This file will automatically update with entries for new content after a build and reload.
+
+Items: {
+	OldNail: {
+		DisplayName: Old Nail
+		Tooltip:
+			'''
+			A traditional weapon of Hallownest. Its blade is blunt with age and wear.
+			Hold up or down to change swing direction
+			Down swings can 'pogo'
+			'''
+	}
+
+	DeepFocus: {
+		DisplayName: Deep Focus
+		Tooltip: +10% max life
+	}
+
+	QuickFocus: {
+		DisplayName: Quick Focus
+		Tooltip: +2.5 hp/s life regen
+	}
+
+	SuperFocus: {
+		DisplayName: Super Focus
+		Tooltip:
+			'''
+			+3 hp/s life regen
+			+15% max life
+			'''
+	}
+
+	FastSlash: {
+		DisplayName: Fast Slash
+		Tooltip: +20% attack speed. More effective for Pale damage.
+	}
+
+	QuickSlash: {
+		DisplayName: Quick Slash
+		Tooltip:
+			'''
+			+35% attack speed. More effective for Pale damage.
+			Good for spell or nail charm loadouts!
+			'''
+	}
+
+	MarkOfPride: {
+		DisplayName: Mark Of Pride
+		Tooltip:
+			'''
+			Extends nail a large amount.
+			Most go through a trial of the lords to get this.
+			'''
+	}
+
+	LongNail: {
+		DisplayName: Long Nail
+		Tooltip:
+			'''
+			Extends nail a moderate amount.
+			Usually sould by a blubbery saleswoman.
+			'''
+	}
+
+	ChannelledNail: {
+		DisplayName: Channelled Nail
+		Tooltip:
+			'''
+			A cleft weapon of Hallownest. The blade is exquisitly balanced.
+			Hold up or down to change swing direction
+			Down swings can 'pogo'
+			'''
+	}
+
+	CoiledNail: {
+		DisplayName: Coiled Nail
+		Tooltip:
+			'''
+			A powerful weapon of Hallownest, refined beyond all others.
+			Hold up or down to change swing direction
+			Down swings can 'pogo'
+			'''
+	}
+
+	PureNail: {
+		DisplayName: Pure Nail
+		Tooltip:
+			'''
+			The ultimate weapon of Hallownest. Crafted to perfection, this ancient nail reveals its true form.
+			Hold up or down to change swing direction
+			Down swings can 'pogo'
+			'''
+	}
+
+	SharpenedNail: {
+		DisplayName: Sharpened Nail
+		Tooltip:
+			'''
+			A traditional weapon of Hallownest, restored to lethal form.
+			Hold up or down to change swing direction
+			Down swings can 'pogo'
+			'''
+	}
+
+	ZoteFlail: {
+		DisplayName: Zote Flail
+		Tooltip: Mah!
+	}
+
+	CharmNotch: {
+		DisplayName: Charm Notch
+		Tooltip: Adds slot specifically for a charm.
+	}
+
+	CharmNotch2: {
+		DisplayName: Charm Notch 2
+		Tooltip: Adds 2nd charm notch.
+	}
+
+	CharmNotch3: {
+		DisplayName: Charm Notch 3
+		Tooltip: Adds 3rd charm notch.
+	}
+
+	CharmNotch4: {
+		DisplayName: Charm Notch 4
+		Tooltip: Adds 4th charm notch.""
+	}
+
+	SprintMaster: {
+		DisplayName: Sprint Master
+		Tooltip: Faster stopping and starting, like in Hollow Knight.
+	}
+
+	DashMaster: {
+		DisplayName: Dash Master
+		Tooltip: Much faster stopping and starting, like in Hollow Knight.
+	}
+
+	FragileStrength: {
+		DisplayName: Fragile Strength
+		Tooltip:
+			'''
+			Strengthens the bearer. (Won't break on death)
+			+15% damage.
+			+10 base damage(affected by percent increases) for Pale damage.
+			-5% crit chance.
+			-10% max health.
+			'''
+	}
+
+	UnbreakableStrength: {
+		DisplayName: Unbreakable Strength
+		Tooltip:
+			'''
+			Strengthens the bearer.
+			+15% damage and crit chance.
+			+20 base damage(affected by percent increases) for Pale damage.
+			'''
+	}
+
+	PaleOre: {
+		Tooltip: Rare, pale metal that emanates an icy chill.
+		DisplayName: Pale Ore
+	}
+
+	DukeFin: {
+		Tooltip: Collected from a defeated fishy foe.
+		DisplayName: Duke Fin
+	}
+
+	UnbreakableHealth: {
+		Tooltip:
+			'''
+			Increases the health of the bearer, allowing them to take more damage.
+			+25% max health
+			+1 hp/s life regen
+			'''
+		DisplayName: Unbreakable Health
+	}
+
+	FragileHealth: {
+		Tooltip:
+			'''
+			Increases the health of the bearer, allowing them to take more damage. (Won't break on death)
+			+15% max health
+			-1 hp/s life regen
+			'''
+		DisplayName: Fragile Health
+	}
+
+	LifeEnder: {
+		DisplayName: Life Ender
+		Tooltip:
+			'''
+			Carved from shellwood
+			Once owned by the mightiest warrior
+			'''
+	}
+
+	HeavyBlow: {
+		DisplayName: Heavy Blow
+		Tooltip:
+			'''
+			+15% damage
+			+35 base damage for pale weapons
+			+20% crit chance for pale weapons
+			+40% attack speed
+			'''
+	}
+
+	SpeedMaster: {
+		DisplayName: Speed Master
+		Tooltip: Accelerate at incredible speeds.
+	}
+
+	SentrySpear: {
+		DisplayName: Sentry Spear
+		Tooltip: You haven't learnt how to dash with it like the sentries in City of Tears :(
+	}
+
+	Splurger: {
+		DisplayName: Splurger
+		Tooltip: splurges all over
+	}
+
+	ShamanStone: {
+		DisplayName: Shaman Stone
+		Tooltip: ""
+	}
+
+	SilkSpearRune: {
+		DisplayName: Silk Spear Rune
+		Tooltip: ""
+	}
+
+	CrossStitchRune: {
+		DisplayName: Cross Stitch Rune
+		Tooltip: ""
+	}
+
+	PaleNailsRune: {
+		DisplayName: Pale Nails Rune
+		Tooltip: ""
+	}
+
+	RuneRageRune: {
+		DisplayName: Rune Rage Rune
+		Tooltip: ""
+	}
+
+	SharpDartRune: {
+		DisplayName: Sharp Dart Rune
+		Tooltip: ""
+	}
+
+	ThreadStormRune: {
+		DisplayName: Thread Storm Rune
+		Tooltip: ""
+	}
+}
+
+Projectiles: {
+	NailSwing.DisplayName: Nail Swing
+	Zote.DisplayName: Zote
+	NailSwingBig.DisplayName: Nail Swing Big
+	LifeEnderSwing.DisplayName: Life Ender Swing
+	SentrySpearProjectile.DisplayName: Sentry Spear Projectile
+	Splurge.DisplayName: Splurge
+	SharpDart.DisplayName: Sharp Dart
+	ThreadStorm.DisplayName: Thread Storm
+}
+
+Configs: {
+	HollowKnightConfig: {
+		CharmLoadoutSupportToggle: {
+			Tooltip: ""
+			Label: Charm Loadout Support Toggle
+		}
+
+		Headers: {
+			Other: Other Header
+			Items: Items Header
+		}
+
+		CharmToggle: {
+			Tooltip: ""
+			Label: Charm Toggle
+		}
+
+		DisplayName: Hollow Knight Config
+	}
+}
+
+CharmSlot: {
+	Charm: Mods.HollowKnight.CharmSlot.Charm
+	CharmDye: Mods.HollowKnight.CharmSlot.CharmDye
+}
+
+Charm: Mods.HollowKnight.Charm
+
+WorldGen: {
+	BlessedWithPaleOreMessage: Mods.HollowKnight.WorldGen.BlessedWithPaleOreMessage
+	PaleOrePassMessage: Mods.HollowKnight.WorldGen.PaleOrePassMessage
+}
+
+Tiles.PaleOre.MapEntry: Pale Ore
+
+DamageClasses: {
+	PaleDamageClass.DisplayName: Pale Damage Class
+	PaleDamage.DisplayName: Pale Damage
+}
+
+NPCs: {
+	ShamanNPC: {
+		DisplayName: Shaman N P C
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+}
+
+"Keybinds.Use Shaman Ability.DisplayName": Use  Shaman  Ability
